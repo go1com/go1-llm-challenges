@@ -4,8 +4,10 @@ date,region,comment
 2026-05-21,Vietnam,Review requests are piling up; it is hard to find a clear hour.
 2026-06-18,Australia,"The generated tests looked plausible, but a few checked the wrong behaviour."
 2026-08-11,Paris,A lot of the integration work needs coordination outside our team.
+2026-08-26,Australia,"First change in the reporting service for me. I asked the assistant to walk through the event handler, then checked it with a fixture."
 2026-09-22,Vietnam,"The assistant speeds up some screens, but we still have to check keyboard access and smaller layouts."
 2026-10-05,Singapore,"It can suggest a fix quickly, but some bugs need more investigation first."
+2026-10-14,Vietnam,The assistant helped me find the enrolment retry path. I recognised the same pattern on the next ticket.
 2026-10-21,Australia,I sometimes remove the assistant footer because I rewrite the generated code.
 2026-11-19,Vietnam,Our coding tools do not all add the same attribution footer to check-ins.
 2026-12-03,Australia,We had to revisit several assumptions about the integration contract.
