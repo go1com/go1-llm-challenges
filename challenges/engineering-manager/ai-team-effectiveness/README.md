@@ -6,14 +6,15 @@ Use the supplied synthetic exports to prepare for that conversation. Use an LLM 
 
 ## Context and files
 
-The extracts cover work opened during calendar year 2026; follow-up dates can extend into 2027. The snapshot was taken on 15 January 2027. All people and records are fictional.
+The exports cover work started during 2026. The snapshot was taken on 15 January 2027, so some events fall in January 2027. All records are fictional. Dates are calendar dates.
 
-AI coding tools were unavailable in January–March. Six people gained access on 1 April; another six on 1 May; the remaining eight on 1 July. Access is not a record of actual tool usage. `people.csv` gives the home region, broad level and access date for each pseudonymous team member. `availability.csv` is a monthly estimate of working availability, with 1.0 representing a normal month; it is not a time sheet.
+| File | What it records |
+| --- | --- |
+| `people.csv` | Engineering roster with home region, level and the date AI tools became available to each engineer. |
+| `availability.csv` | Estimated working availability by engineer and month. A value of 1.0 represents a normal working month. |
+| `work_items.csv` | One row per item started in 2026. `queued_on` is queue entry, `opened` is the start of work and `completed` is the first recorded completion. Size points are planning estimates. `follow_up` records any follow-up known at the snapshot date. |
+| `pull_requests.csv` | PR activity with work item and author IDs. A work item can have several PRs. `lines_added` includes `test_lines_added`. `rework` indicates recorded follow-up on a PR. |
+| `deployments.csv` | Deployment dates and incidents linked within 48 hours. Slash-separated dates use day/month/year. |
+| `team_comments.csv` | Selected comments from team conversations. |
 
-`work_items.csv` contains one record per work item, with its opening and first completion dates, work type and relative size estimate assigned during planning. Size points are approximate, not a measure of customer value. `follow_up` is the type of follow-up recorded by the snapshot, if any; `none` means no follow-up was recorded, not that none occurred. The completion date is the first recorded completion; later reopenings do not update it, and resolution dates are not included. Bug work can be reopened; UI follow-up may concern accessibility or responsive behaviour; and integration follow-up may concern a system contract. These fields do not measure the severity or completeness of follow-up.
-
-`pull_requests.csv` is an export of PR activity, linked to its work item and author. A work item may have multiple PRs. `checkin_comment` is the check-in message as exported. `lines_added` includes `test_lines_added`; both are additions, not net change or an assessment of quality. `rework` marks PRs recorded as needing follow-up, but does not describe severity or capture every defect. Dates are calendar dates and review waits include non-working days.
-
-`deployments.csv` comes from the deployment export. A new reporting system was introduced on 1 July. Dates from the old system use ISO year-month-day; the new system exports day/month/year. An incident is one linked to a deployment within 48 hours. The counts are incomplete measures of quality and the observation window varies near the end of the extract.
-
-`team_comments.csv` contains selected comments from team conversations, not a representative survey or a complete record. The exports are operational records and may contain extraction or recording issues. No individual-level performance ranking is requested.
+Keep your recommendation at team level.
